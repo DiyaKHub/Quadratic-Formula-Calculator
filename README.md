@@ -39,4 +39,4 @@ The program demonstrates how mathematical formulas can be translated into Python
 - Python Standard Library (`math`)
 - Command-Line Interface
 
-Created Dec 2023
+Created January 2024
